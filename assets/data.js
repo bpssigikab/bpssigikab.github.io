@@ -1434,30 +1434,30 @@ const DATA = {
   "pembaruan": {
     "ipm": {
       "periode": "2026",
-      "pada": "2026-11-25T09:06:47+08:00",
+      "pada": "2026-11-30T07:31:59+08:00",
       "oleh": "Web API BPS — tabel 278 BPS Sulteng"
     },
     "kemiskinan": {
       "periode": "2026",
-      "pada": "2026-11-25T09:06:47+08:00",
+      "pada": "2026-11-30T07:31:59+08:00",
       "oleh": "Web API BPS — tabel 90 BPS Sulteng"
     },
     "naker": {
       "periode": "2026",
-      "pada": "2026-11-25T09:06:47+08:00",
+      "pada": "2026-11-30T07:31:59+08:00",
       "oleh": "Web API BPS — tabel 91 BPS Sulteng"
     },
     "pdrbTw": {
       "periode": "TW I-2026",
-      "pada": "2026-11-25T09:06:47+08:00",
+      "pada": "2026-11-30T07:31:59+08:00",
       "oleh": "Web API BPS — tabel 287 BPS Sulteng"
     }
   },
   "meta": {
-    "terbit": "2026-11-25T09:06:47+08:00",
+    "terbit": "2026-11-30T07:31:59+08:00",
     "versi_berkas": "sigi-awal",
     "catatan": "Angka diperbarui otomatis dari Web API BPS oleh GitHub Actions.",
-    "sinkron_terakhir": "2026-11-25T09:06:47+08:00"
+    "sinkron_terakhir": "2026-11-30T07:31:59+08:00"
   },
   "kependudukanAngka": {
     "tahun": "2025",
@@ -1471,50 +1471,50 @@ const DATA = {
         "judul": "Pada tahun 2026, jumlah penduduk miskin di Kabupaten Sigi berjumlah 24,43 ribu orang (9,76 persen dari total penduduk).",
         "tanggal": "2026-11-05",
         "ringkas": "Pada tahun 2026, jumlah penduduk miskin di Kabupaten Sigi berjumlah 24,43 ribu orang (9,76 persen dari total penduduk). Secara persentase, persentase penduduk miskin di kabupaten Sigi Tahun 2026 (9,76 persen) menurun dibandingkan dengan tahun 2025 (10,47 perse",
-        "unduh": "https://webapi.bps.go.id/download.php?f=AQADDbcDyGwzLGuYlTu2lTbUXWCCpqb-FNPRJu1yPM4zYnE1-Phx9WugIr6cZ_AQ9TKJNYnBGnIyYP4DHeVB7pC99XLKKeUJppoO_Zfk7dxEGBjkvNTc8AW2gBBJFHc0-8ERoIO-78svjh6qqxbED-MGhJ8jAK5nBbUMC56QDKwUxHNNQSceeCKzMW6Ayl7pdPPHH0_yfUK-tkIsVchXphys9fuUjznAnUleJKVNaBd95dfWahhxtzY5cnMkRpnppb7Scq6l4gYS-n0ls4CTwxM",
-        "gambar": "https://webapi.bps.go.id/cover.php?f=AQADWQ_LzpkBS3j_JH74fyMLY4Gae0LMzK15zca1AxfjQqCjwnzUma4Gzb3-XRfqNAPegkYpHFY3IbiaIpqgVVkoMXqe5M5B321Cjc6JQdevayMEgz72nRqxjhOYMiGc4tcL2o46ug3kHHgwgI02iVIGHPkuYmMavL_K8jJSzOiZyIJkDzBw4l9FBjYx2NSP3IPYIeF4s0lK1M-Lkch8UY82D8z5D-7WdmCb7SA3kfctE3zn7dEIiNA6Wci6Hc7-949NbbHc4XeVKfasrnc7gurC5gxWzqWZCjg"
+        "unduh": "https://webapi.bps.go.id/download.php?f=AQADf4xD8mM0yVaeB3_O6diVoFCxX4UYGv3E7nSmCzwaKosWweKomFdh-WsP659mpThLdkSNCSQNdIFdzbzWQztECon1hKr3jJT2qkh-sFs1xSUylsrEAvYlssvyt5I0yf2Gu-KnEqhDCD45hCFxCiDwHHqRzTAXFY25ahT82XWoehOrYJcb0YQ5qlPNfOPco3A2s9y0wguswAtdbcLPVLFqPDJNF3xYfErxs8rL3EKyn2VNi50yociwwhapWjMuU3LuTah4IAPZUMDgKkACOkY",
+        "gambar": "https://webapi.bps.go.id/cover.php?f=AQADpdYkeh5edtbZlsU8E4k-mG9ZDp3IpecOIA-MKUUU5cGmHaMlAgO4FxfG0sk0SvTLb5TVjgZZw5fxH1AytlRm-MdYIBibi5Kv_2gJCjOWwvNQlaKI3fHvNdaD2zi4fiQvsYCwtvqP5rvzePeHL9glQo2V7UTTvOU2E2VIVLh2buX2_MhrzRwf__Bo7f2cQ4rNwbyn11naN06y7itVgijIl3qKAjQfK7PSI1jRhQ8k1s2D8F7EwBPRBPEVJLdaK9r2yzp12b8-6q7XqsgbjyG3y_OmKqJLma8"
       },
       {
         "judul": "Pertumbuhan IPM 2026 mengalami percepatan dari tahun sebelumnya. Seluruh dimensi pembentuk IPM mengalami peningkatan terutama standar hidup layak.",
         "tanggal": "2026-11-05",
         "ringkas": "Pembangunan manusia di Kabupaten Sigi terus mengalami kemajuan. Status pembangunan manusia di Kabupaten Sigi sudah berada di level “tinggi”. Selama 2023–2026, IPM Kabupaten Sigi terus mengalami peningkatan setiap tahunnya, dari 70,28 pada tahun 2023 menjadi 72",
-        "unduh": "https://webapi.bps.go.id/download.php?f=AQADgS9KPT_fnaElp9LSeHkzZr02jEAAQ1pBB0PABSs6nsziUbt20BS-lV6w_PXvclPiuQKFpJD46-BL3mZYIzGN-AwLK_dalQjaUGj57CrbhJOlr3cWHhiaVDUpTCbbPeDHPmentKSLFCnvVPKBrzGMBuwQUMl2MwKUzMu9pjyKss4gEkpqDLu4d6oZMu4nnqwpWzHd4YSgi5PZDl6qoFkHBUx880gqW_-A5J439KJwTt6CpH8VmgzqyE413B5s6m268lQkBToHGQNgokFo94FhfyVBDkd27aie9aRH21E",
-        "gambar": "https://webapi.bps.go.id/cover.php?f=AQAD71pj3B9b9OvhJI7oTyCndhm7lWQH2gf8ELmG6ApQNDHGNN37yQXGI9ApLV026TpniSGr4ByG0iV_9_JFsWmClr81L6_B7sr80SNiOpHJSf7COpfUDOF1r4mzxpDiMgORKiiBn6T8tz2Jba5SvF2XXmSIWQ0RsMmiGQgqg6EKoVgYiFGmwQysGVMRXm_2lx9lgHXnZS-lD-ZzogtwTc4F_QIYgINNLw-U4SfGwqmUvxSOYHBpuWr8nhCcwrZj-cEGL1KCH3B0Jsu2IExdFgoIXTZ-S4xw9tEuylmkzgg8anrD8qvjydo"
+        "unduh": "https://webapi.bps.go.id/download.php?f=AQADispXMvz9bkqzS7T_1HJZXDdDDBUIKAhhwk7JJe0VIrvQseaqmfncF-jA3_Z6t--nTYGfqZrJaPaG6Cko4JZIqV-chHDGOZamfccOsp0zrrf2OTbmKoQowM0bbUZpwZ9OvbMUgc1oM8H0RUibCxYjF993CtwhLGrD7Mtnyj6ImFsQJ50kmY7Ril4nHvw0RttLzeomZpPPsc33DXpiXvDrVW-vNWPZdZ-NuJEOGnKfTHC2nT5LOzNZh_ZKns0TPp_ZpsRBTagtUjEaWPZfBJF2LLP5EpZKc1tTvSg_90s",
+        "gambar": "https://webapi.bps.go.id/cover.php?f=AQADe_zFMKXan9PfHclS9YSqUttYW_41GPYNLsSJ02hfiIvjQq4x_xbnxtQUcs3Rh4zt4YMrrkDqsaDYnCbvQ66_8dIKFy4WTl9VyRUdiQstc5HX_3gwiH-g3hLeoGH8AXNa4MSTQOHSwJ7AA15mO6w8J9Z9gmteQbTWnNNr9hAOwSQpcxb9IzI9a4jtqtxxouJ4YYd3n4d1iMGLu7PIUAcE_Y22mL66ZhOjQzbd0C9qxFSebYnVcq0JJfbra4xnO21q_MiYeD00lAm7ADpyCxIw1mYq0KrW42HtkaIYst1QrllEMZgSiz8"
       },
       {
         "judul": "Indeks Pembangunan Manusia (IPM) Kabupaten Sigi tahun 2025 mencapai 71,68, meningkat 0,78 poin dibandingkan tahun sebelumnya (70,90).",
         "tanggal": "2026-04-06",
         "ringkas": "Pembangunan manusia di Kabupaten Sigi terus mengalami kemajuan. Status pembangunan manusia di Kabupaten Sigi sudah berada di level “tinggi”. Selama 2022–2025, IPM Kabupaten Sigi terus mengalami peningkatan setiap tahunnya, dari 69,40 pada tahun 2022 menjadi 71",
-        "unduh": "https://webapi.bps.go.id/download.php?f=AQAD6C_FBizKElmP4ES5lHauZ3gJ-SrSP4eqnDFwzgOCPnJ_UDXKcEt-w5f3n6M71gMvUhCmf3keI8rH9YTXwe2Z9tXrw6NRvrAlQQrvvnwfd20XiqHxCG6CxhpcnjRO2ehlYV_PJONwlfQ9Gt-tZgiGyaERSbYx2g7zdyK-j-4aub3VVehnAfIbmCx-ogUI8kHNh0lVh0xo2fwx60xlZZPO4f1rFvgrdKotzd3HXTYEl_t8--im_itKHdpjp0dMNgNQM8NWuXB_5oqNSUokGAM1rmMQIT7am1_fLuck7WT80GsrZzB4B0XSZ1fUh0TUdE0V2JSmP0wUvdlBMCfLNUHvWYoqX3Rb6ql2mcrNvIHdkM7LCyqhJppNfiafi9U5fKVi",
-        "gambar": "https://webapi.bps.go.id/cover.php?f=AQADvJtxhcAcPc3VxTIBGo4FmsejcycAKA3Ov3Z3QQE1BC7xPPYYRS3MVIvJAOWrfd8IFxsg7vwr9QZ900FkxmXfcYBXSCJeXRWakkgAGtqHpD3qaWNhnNDij0JzYvaEdPgtly-UPy9UipXJnwtWSHPKtAX6-xW3kSh66d6pIG6ww-wY-gQcJIT4XFiWz7K9w4uvOZFLkuxEU-f8zVtuRQPhBfCI2UbPkMwfwF8z7AGRwL234vV1Y6L0bXD7TXTOa0QR-hdFF1C1dd_PwE3jf2-aNowPC9HoaCa8e9XL4U6F5yJeu_ZP7GaXiQ6SLge_Cmry7EfxVh_qTaoyDrsh-5BC9-2b3g6Mxd5ir1u4Yxk9SmC05prk0MIYb4mbdeD2MuPvZG0EfldT8ydVIo8BBQ"
+        "unduh": "https://webapi.bps.go.id/download.php?f=AQADu8jps2Yk96EOq-gyoEr8Jnv7z-5kLhphaOBcImfsUwSDNgI9_rIsmr88Xsk6oB5gefhtVMteUxkDqaiouTo0yOVTSAQH3Gahi8oTBz2xHH0fXGD9iXVz_GeQ0KPp_83IU1-qNWOUX1JV2RsNb_fZUsoeE_2aFM0AFyqAOSyuUG2agaSaxQ6nIAk_x8Mhzn-H--lwhomEbNUjG1pfpbXxuhjhHaWZ35RQ6dFBmIlWTWHDhcnCpjnC3bO7q99vWuu0-UYCNjqaL2JDkOdGoPFoZ6kxt8i9k_wi38JqzjEBwaw4D5A_-VZgHq_gu3yRfQobC-s5UP0nyicVCuLszv-6eFbAKTpqDM6kM7TKnyUg4yCACq6vBajPkyqfDimYGLpL",
+        "gambar": "https://webapi.bps.go.id/cover.php?f=AQADEQZ0yDVhAEMAsY76ONSYa4Ttpk21L3bDwmKmcj54Dn1uiG05fLaP1dWeig4av5Ubupt5fIfMWm-HJcA040iWFWmar8WpjiW0IWU67eLw_lLSGS1p_7GVD4gFh3dLMHqAtXrJU4McFPWGSirdQ8CCGBgxwhUzrS7EW1nWXR7NFr9-E_Qb9aoA0hVyw6gHcwxxM5DZGkf0zANI51HnXWQ-gUAhDTiPbfSnIeOzBuKxTcpg4CT88HI560jHqBmYNq2zve_tIgwt2fiE8qYvy814TXF5XWlN_t4BLAUCl_a4ZNl3dFfkpAAwhoq4B4fGRHLrdZ5IGYxNXjOukcxtE8f2eykP7o_z5iDaz3RrKUdPcpYWHAbhcqRZETvDK9UEPjb5-hC_Cd9r23TfNecUlw"
       },
       {
         "judul": "Profil Kemiskinan di Kabupaten Sigi 2025",
         "tanggal": "2026-03-06",
         "ringkas": "Pada tahun 2025, jumlah penduduk miskin di Kabupaten Sigi berjumlah 26,03 ribu orang (10,47 persen dari total penduduk). Secara persentase, persentase penduduk miskin di kabupaten Sigi Tahun 2025 (10,47 persen) menurun dibandingkan dengan tahun 2024 (12,06 per",
-        "unduh": "https://webapi.bps.go.id/download.php?f=AQADaFc6ZYaYLvjOLoUfkg5GSkfUKLWKs1SnZYuOWu0mTWi6BqLQOXjLYQzVzIMtqSVsiT9aaU8EgEFctKurBDbVyPhsSDqmLnZ00sXrXnXkwLJ32PPtUJ99bhrK7t1BhAC3gMnTZKACwgf56CWBWuSHn0Gz38ftTg7ixDCJ6tHkgr8o6W-hkCx6g_PKREFJhpdV-iJ30bY4JTQMrIYz7ExmrDNu_SK_tumWv_SIzFMsExc7OCQJyRpROLWLxgfXKP0T-ObikigA5Tl25vM",
-        "gambar": "https://webapi.bps.go.id/cover.php?f=AQADh90J_-TVC-5flfAwVX8vPDXNrP9fctd1SsSuHLeH_QUwI0NkWRaa-AWWKHszLgFFY-Z8Vzjr6jL_7lamu-P8vt0_-1gI6NUSz0VL1lmbGnDHmo3DmxZdTDuKm2vWuVxO08RET8NnnxH7JnSh4uN4p7BcJGwPAWMkVxxNtgbEu9GQYXt9sz2dXwMiS5XbSufzOFerL0lS4vcDidMit8u9qIJmH9fu6hiOgb2ArpFyq9MwA5PJX0x3F_uSx35A0jEsGQwALbxX_Iz6AjjHnb1NHfcGYzE"
+        "unduh": "https://webapi.bps.go.id/download.php?f=AQADoqHbQSFbU7yE0qLEtu1DTvJ7-fMtDBM9McdYdDbwMMWncYShNDdWilGog6gYgz6VAuLPfpz-AI9F4dGlZfLGmM1ZIZuJB3clnDQBFKwT75vw5BGU1h00B38hAu4LJtUc94tW01bJ4eTJ630YONkF1vuCmsVsh0HLxGonwZZ1o9HTZ1k73PgWgGK-UX43XQ7698o_GCAmuzcNG9gWSPynNxm5LkEMXQHEtBfEsOSjlUkNf2E7hCK20d_jRt6WXrGfvP8F-8U1wM9IM94",
+        "gambar": "https://webapi.bps.go.id/cover.php?f=AQADIRf8MW7l0vHgnXg1S8m6lnrUzK5ye5CSxi6EBJTtFlkviv8xbvtKzxCtp9zfAipx6FNboX5axNGUnDosNDNEEU0w9effybwZwn8ss-dz_omFBvhwYXueegwdWYXDsoRkxwmIBXagwoHYTb9aOR3ZZHAwIabjmnTJTWqHBfJleBT3h-dMRq0qIscni2BA-HilFV6Ni7DT0Fg5L1k8f5QZe20cYhp9thL1II_mX4J631RORAf39RzmgE7EHM7RK80J02oHaCzTKMakRzAXRcTZZvcs4Yo"
       },
       {
         "judul": "Profil Kemiskinan di Kabupaten Sigi 2024",
         "tanggal": "2026-03-06",
         "ringkas": "Pada tahun 2024, jumlah penduduk miskin di Kabupaten Sigi berjumlah 29,80 ribu orang (12,06 persen dari total penduduk). Secara persentase, persentase penduduk miskin di kabupaten Sigi Tahun 2024 (12,06 persen) menurun dibandingkan dengan tahun 2023 (12,83 per",
-        "unduh": "https://webapi.bps.go.id/download.php?f=AQADNtUUKZNrhWpJxuoV47sWcnjHmV4AfqKpYbqNZfoeNngbL8EcaAMxQJ6djd7B_yu2bUWanQgaSWC27c7hl2TejzxfHDZnqYG0g_3hClkL002lYELiwJ7MwcJNdRMv4RAACdw_Qi3_kg94yH9rgCECeVpNS_9eMGMZgXvcqdHhmIJ91xNVJLFY5sheU-WNY6YoDBT2zZBEs0ErZbd1QPvLkwzHCbRCPT6F0pkmtJJMRt3Ra8JinpGS7_hVWq8wwXQTgwIqlhOQyhOxJtQ",
-        "gambar": "https://webapi.bps.go.id/cover.php?f=AQADLcsaW5Gdr4UHPbio58WfG0Ym9a9lvC7bR7NlnYz9BUfx4r-N5IJgVRFpstY0z9imM2JjubS00M6GYyK6noCDtAc2FU1CqZa9lUpWXDBfRpBbgZDFyBiwz4IyXZ1Hs1k7QEUUcdbMwjS4EcNEQ0ULvMgcrLHVrI5KLDSNwWkELJomM8vdbqPbbrTQb5EglheRj4-vPOtV4F_UOAxJndMGGf6HkH-PpBzTVIINUzuIERhAmkxgk0iDOn4g85-Bs6z3gPV6pY0FIRyzcpZqb13cQHR4Kyk"
+        "unduh": "https://webapi.bps.go.id/download.php?f=AQADumr1A1BJofLaHVBCVQn9TmtOiqvYKmFZv9qOaIMIcY9ziUOr8ChChnosZcBYiwMq5Aq-Sx6J_UaWbYNqr620sDlLFgLR_1aWePi7NV3TBIJVTMVfr9Zq4ClWW_tHMIUVLj4jYStKDt45PXQQbrTSfXz3Pyyp034_Vyqp1yr2vHp0PElTlMyRL_RUDSYIblyyQtwISgntnf3S9ULHgE5sGxRl-YEjKndDXPzGQwStvWIMWt0qmDqGXLvS66MUV2tcH4K2i4wanhQNoUY",
+        "gambar": "https://webapi.bps.go.id/cover.php?f=AQADDRpwyxgGpLgjvL96nZ8Ao3nlZTKlRVE7OO_AvvmHLqRYeco0HETWM2bgI-kj6ojrquo5T5msGvXeuuk_VCfud7jcPLcf-MLg6h0X4-DSLHDOMZHnI6fVeL5cmVQPO-nk8H_7hH9OqYhItsvJEIt4Cl3PZjmtf4rtcjVYVkx8gyLA82tSwIMkHqnu4sGgj4wOsFWt8YHaf5NCHa65oM1Xyy2_L7_6U7NDhyzvImrKgNDtHIdbvH32WHLcLugxbrz0d7kWbdyD2CYkv5Kqbw8G4TZ9fzk"
       },
       {
         "judul": "Ekonomi Kabupaten Sigi Tahun 2024 tumbuh 3,50 persen",
         "tanggal": "2026-02-10",
         "ringkas": "Ekonomi Kabupaten Sigi tahun 2024 tumbuh sebesar 3,50 persen. Dari sisi produksi, pertumbuhan tertinggi terjadi pada Lapangan Usaha Transportasi dan Pergudangan mengalami pertumbuhan tertinggi sebesar 12,92 persen. Sementara dari sisi pengeluaran, pertumbuhan ",
-        "unduh": "https://webapi.bps.go.id/download.php?f=AQADC8nvLtDD64dJh__s2Kq1f4Ep4_osG0Ok_mLS0WVEmRpcahQD0SkLzGt4PtvYhwUgNbcPTkk0wtQfBPYjbhurq-RJ0h6BNXViAOWPhCnE5h33xiVRIV2eXcmJp-Ul7XFmS0KWgyjE9Q2U6W1EB2MZoU3kQJ4-NA-vVRCJ3XFIWMp9pM0mdTOUW-lut3eyIVOhTc8M2OcxElt_JJGiT1sm43TVXczAig9gQYDARGsjM03jxtu5fGBXNzJ6yFIxTQgYRFbOxrLvy5ANMTkRA-PxQSCg4gxARhE",
-        "gambar": "https://webapi.bps.go.id/cover.php?f=AQADmOZqXBK_dO-zDn_0tp1CcVHuJOAx5OjrjiW1fVSd1eHEUsyCK8_adNOmkNI_uVDYgJzoMR2SHOmgFD0keqAMeULZgZt5C5W9byWBhT3GCXeAhT1PxxU8X7WnqqrVx3BkW7-7SynarpFJJQDUMTrSymsgchx1JpHYupaGIJ3YfZsIfO7GgA1KGWnVTWw_Wr4Qtz27gsmZNaJGiO0fl9IGjjIolwIhWeJNVYKSbO-ljbcbgovzaaW38imADHkprltUra7nQaBzek2J8cKxk8VsPDkRHl1Hr72wlpUSf0Y9GoM"
+        "unduh": "https://webapi.bps.go.id/download.php?f=AQADr45RUzlZ_uF1v_3OPI_3OeAmFkry1dkodo_ejKZzXTq78Etouy5HVqh_z3wygs32xU210B055RHawhwl7bgto4XhUTV_aDJsjGnFtj7nA3U0WX7zraTmsrG6yyDIM9e3_OE0vcicvYQxfoGSrS5nlcVQ-hwNt_6a7eQM4vVNjEuHWm2jsuzp9gNnIL8zkilEjrlm9_GnR41uhQucoLwYpzxMFEtV9qpNihpy_a3cbfQoVQc7cz1wQzfkCxj8C88d8KPeReA5pzH8LNouiKdbX0x7bHDGKro",
+        "gambar": "https://webapi.bps.go.id/cover.php?f=AQADdhkQVb1TCA8B4GUXLW1_aSSO6d79fQe9UYR_tktwJZDTUInkNy4y4EM5RqO09R7uSjGy1CYNNsnZmtv0bbIDWfDP_U1_u4IYk8y_DkvGYTYyVCG88C93cK5oLuC9SDlxSjP9V7CwfLI_ZXyf0MAugycxmLkqmzkGY8N8bq0qeo8Nm3uVTudri1fsgAeOSZJCBlKp6qmJwrA95b1pSEkQQ6HWtYU4zVNQefx8cl2dCCdsI3BKOGXUUoVg9QjAcQaYO_nkb3DlIy4MZjsBG1Gpv1hHvPF4_9cBYvnM3e1llvM"
       },
       {
         "judul": "Indeks Pembangunan Manusia (IPM) Kabupaten Sigi tahun 2023 mencapai 70,28, meningkat 0,88 poin dibandingkan tahun sebelumnya yang sebesar 69,40",
         "tanggal": "2026-02-10",
         "ringkas": "Pembangunan manusia di Kabupaten Sigi terus mengalami kemajuan. Status pembangunan manusia di Kabupaten Sigi sudah berada di level “tinggi”. Selama 2020–2023, IPM Kabupaten Sigi terus mengalami peningkatan setiap tahunnya, dari 68,48 pada tahun 2020 menjadi 70",
-        "unduh": "https://webapi.bps.go.id/download.php?f=AQADTPPtLTPlwTH30JPUJDmRwUYLi36htyw1EcYgIbLdX7ZDEk3R8HEJb6SgDG2HAcJSRiYMX7D5rzbawFhkMH-VbAZ8-mOn21hIg1c6ISWd-WqFDj-Wv-GyufMno4FDbLCUC8wla6BKD7_r_tv_lMu938ouE82-95K7vYtVve-l4eTfpP0qdtqeLkL3e_o9cKc6O9aqnPZhF1XvlGpdXMnCViDMFP7qM4JrCkB9ZjUTKH8KkUahHEj0zr4TK-40sja2YsOz7YKFxdoVpXY0BnShGqa-hFhyj3rq6iTmRJgHnLOPCfMhWOujD8ZlvTSOxDszyjKTRSneYd-3N-VnUSj6h0Qeubc_-1T8ryCg2k81tUvfo3pxhv02ewPrtFEOYd_gQ-_MzQ9zTnG5zMojFXl9Tdrv",
-        "gambar": "https://webapi.bps.go.id/cover.php?f=AQADmt-Y1DLOhAg8Isk0tWM1kNfo07SuRuEyrBr3qmREcCzyZzn9iDIVbxheRcwgCjagOIvU7W_OU1UrnrgZ2-2INWc3A44m38Ar75wVcaaZJgQ3aSmvVgRJQ9rZ2L7sWK-13M7Doz9uT_66K22eRDp6jJqyxyNLAUTcKNtKYGqsksAwgqA7FvkLi-kIThV8FPZgbOD5AzYb6QgrFRdvV8sP7tN1SqjTNT3h8qRaEgFoFVoLNCqhJXjjP3zEBfHslSuTyt1GxLynYXwn0hWWFodcl0_FuaVwev3QGvaPNKVuUxE8TKeqC6eX_bgiB0GDp8zTm_FlOIRaWEPLl--qy7fZOpB7IbrF_WBUOqafzXmlLnDabYkhFc1m4MZbSr7C2i1RL9A_ezs7a7Szy3xt0-KkeDxZd7qMILye7RtF"
+        "unduh": "https://webapi.bps.go.id/download.php?f=AQAD4q2Tr1I1ZLqDV6i5lijE6zgfMLJc6XzyCYuecuTXzMY39Dmv-rzgQmD1ZPmbOY1sTlXTIRFbcRdOaWyZCBy9lodf-PfipYJ-oSpubY-G-ffLVWvnbjkpBj2vPVBF9CAvfmArdulMC6GsT8llI40RmHtwpH8YuHFmG3o8epncLETTpK7g7zkUS7q6bpEhCqLW8iUw0D0Ae8UDzygRY9N99AFB-QB1jIjwV5Hd0CW4kxYjjocqXpeTqTkzP75rd7-QIjjwAwVPcRsDoSgY2S4RbkuJWqhCVM6wWDsf8VTlAY2BX35ciHFnmJjY7ZKx9ZXRAPl3RoaqQ6HMfI7Zoqtt2s896_DAdtgBBPQpGxerOmgjksfBB3OG3mW2pwjJUZS7kMhy3iGiDLj9x0WnHougXMZ2",
+        "gambar": "https://webapi.bps.go.id/cover.php?f=AQADUO3sKy2lj6cwkLm3Fv-XcohZN3bcmh1S0OWLfQhNrd3VztngkUQRxKhn0wY2WY7GiZMHJtfMwy3hjyD-UgDtEV4g4a_993ZGfdXLYvAxnefW4EhBXnO0tRqdU30uvgHHEaAZM-8iXcWALJn4X7TBgVMncV69gLBP0vuu_zAoyZzqhXuqIzchhzz8FZBVBP10cqyYKSF9ukl4mGkVTKt3rU0BNxcBwROH-IZ2S2BVPylq8AIwj0_m8SD9JpAXogK22DYoH4dZuPSvF3OpuZMwJY0IWcf5HTtc5VGTPKpt9MO0oJKZxzCvk9YrYbXGm7IOUX9yXHirVm3WXeElZe_zqhzNofSbp0R19beG94ZCkeKmxQEHoHbQaA4LcvLrXcsiics5eU6vGzhSDiruaOhzcrh0_U1bzsNCuLbZ"
       }
     ],
     "publikasi": [
@@ -1522,64 +1522,64 @@ const DATA = {
         "judul": "Statistik Keuangan Pemerintah Desa Kabupaten Sigi 2024 dan 2025",
         "tanggal": "2026-11-11",
         "ringkas": "Publikasi Statistik Keuangan Pemerintah Desa Kabupaten Sigi 2024 dan 2025 merupakan publikasi yang disusun dan diterbitkan oleh Badan Pusat Statistik (BPS) Kabupaten Sigi untuk memenuhi kebutuhan akan data statistik keuangan desa. Data yang disajikan dalam pub",
-        "unduh": "https://webapi.bps.go.id/download.php?f=AQAD9xyayMpwFRlJriAB2YHwoz_WNr6O5DLRawOiYPp6DZx31pk-GjUDVt3ZckCnZKI0BO6y0k5mXLUIFecum9y_PBzMl556BU59aQJR_qdZoaS5qGghbZ6Uc56nLEnPdAPVOwbIhjxZNhugklkRUPS3eshxf3DmVZP-PCDP6SLxRBLbKsSbSyTTwaNlxpTF4C-e-WmiFgk2KtD_CSKba4Dfm2riBbifOouiEqrR3uv83gFUhdAUmSLOp3gSRp8BQ7salgUee8ZHtaUMdxAXGsCcl1WzgzqQs-p4vCWch32CiglvLJGBtLcJ02dyfOhWkETADH4wJBa5XSfemTnwG0nwnNNaRDBSsGGjqA",
-        "gambar": "https://webapi.bps.go.id/cover.php?f=AQADMpvxv2E50OJZGrmppMyzUHe3RF4quXp0n7CLh2D6Juo0YpdceVXslkQyUBbE9Qc2VDEzE-FUttIXi2EUco2S_P3WDqV5rZcSMIwKs4H5leZunOpkwX5_WitFigV6s_mHxZj7i2GcapYBtbEA-hb_skm95PpSB7kM3PbsdtEjqhYNCA7axltxip48_akUKJ1gOuOLhRAhGPUgGuHJr19g-s-WcC66GbNf_2CuLXAFDFp5hI8WvdjwtFjPmbPo-18pVt7Go7j-UWf8bW7kBcoJM8k5dJJfvjF_pkgGCWmGNKWUr5GfyfLyzfFut9PKfZexcULE-L0o-_tnIoSS6G4oijJkseUiKB9s_KhlCw",
+        "unduh": "https://webapi.bps.go.id/download.php?f=AQAD350XWwfOxCHFuIwBhk7ewrOCjsdO2ayXGY230bf4Wdt9Ptc7ZQkHcp7r9xtc1-G1-Z3N_zIwo-9v7J5160DSgkYYROw9osOyny7Bxh-zPiaSqeIdf-hQ7-ihzMj8NhgqlyRwz-3yqdyXb9QURBwb1LPQ_FD6F4-0PuP4kP2DLUeSlbg5AERCEklTEQ_LtIW8CtfNUQzCPyM_sSq10iEIjcKfD2wC78p1UmJglFdah1GhX9pIdNBklHZ8370C44OUBdZXXiHXF-sebgYj6vBpwE8bT9tr7Yg8Ye51BADqpTTiXZ1_ZQ4ileh4ZAyatfdyeVfOeeB_sV88vdssCC5Qb1h9QmJmhkeOzA",
+        "gambar": "https://webapi.bps.go.id/cover.php?f=AQADXS0PD0vuiM95HZwRLet79nPv1Yeh32wfbVFH0ctBekYfiFFLTSx5XylLQhzJzMM5BlkrT-mWS2CMzvyfVG2Us3W4szibgpEdJevDzUa38IIsNaIzlyKe9CiLkBNOOAElw-LMdCr5zHLZdkqKz3XBriH0EHUPyt8fN5y1lXhZu33mNArAnCAv8nY2DupOPzuwItABw3JTp8aCqleiTl2IZ3sNPD0S4hHYRutYi690mit5qmMmGUwEtivrDsH1ok9o3srRh8EOONyEiD49OtbTSF2jtT0o3SZ3lzmF37GNaBUnTsNwB0du9hCitAPgQHIX3LIlZnYVo2SNEo53Zh-EoiLcOTRPxPvt2OMNhQ",
         "ukuran": "3.82 MB"
       },
       {
         "judul": "Indeks Pembangunan Manusia 2026",
         "tanggal": "2026-11-05",
         "ringkas": "Pembangunan manusia adalah suatu proses pembangunan yang bertujuan agarsetiap manusia mempunyai lebih banyak pilihan, khususnya dalam kesehatan, pendidikan dan pendapatan. Pembangunan manusia sebagai ukuran kinerja pembangunan secara keseluruhan dibentuk melal",
-        "unduh": "https://webapi.bps.go.id/download.php?f=AQADR9IwdSu0G2ZqoGuAj0RndGs7dWiuW08B62rC6BNqwEJmgggnWRm0MQ_bvIon1jOWcHwqQuCkuzy30G0U1WBRI2lGkOaAcnh9bgrI671NaNioticrVFzt8mNYjwHcHJyi5hS9JYgE__ie8VAWY-iLUJ02pD22mEb-RnVmgd57CX8xq3x3GP2G1zN4sDIy_9YK1QlexwJcsBedPMuKgYs_h1B2gNRM6xjjpoGmTofglS7BewPQ_lUsFyRo2hUHj_Z4qjc5BWUWNvRei3xvXgvd-BLSGX9k4cPZKVdvgyrS52sAF-_XFyHeHWQ",
-        "gambar": "https://webapi.bps.go.id/cover.php?f=AQAD4ilHRvFr1ycYElC2y9H3X5tow7jZu4fCiTOMWRe8pd97dcQto_3PY78ZgWSUFzfjchAyzeo5uRS39dVxyzdWktxGYHUUlfRZqJomNO65sE58fxD56prVB-lpchpFcEvo8gCVcOgBFpEQM3o5m7J9-_znWETqrMXsZF_MjzkulrqVvZnpewOPsO8e-AgsqtzsX6ch0XDVZavLRqfowtAO4CFK0kCK3lRjupY5KvFMk8LOZOjRQR3mVQq4eHgJ4vdBg1MuMJ22dDAriBCkEi2mLcRO3W_Ng1ect5Io53V6fVJNueZ-LfbESYOYGSw",
+        "unduh": "https://webapi.bps.go.id/download.php?f=AQADWTGF92cIugMrW6FtIirph7vtlbQU_WoYkQXHsNF8OZVTiS78TYEweSYhFeTUkkg2ibVQj4793Esk9UX-KsJQtzqPCgT6T3MJ54hJx5fZ_qsYmGaL-UETVuxEdVUH_sm-Yivr9mvveDiFZhjvLm5HOVb7Q4LfdaL0z0kWaHnisTFUSpM0iQOs_q7O4n9c3VDCubLb4jljyy_CGcvkDTr4EOQPrE8I3XGitXYP9MJbsEy4Q8kOu_cmx6fhDHMwB8Shn7I-p80oqMA7ptQFRzyEo3VNH6_CiyQtr02PrsrXlxEB4Z-XCGzMOgY",
+        "gambar": "https://webapi.bps.go.id/cover.php?f=AQADDGDfZEKJKKLGFz-IU0vAh2y74vfhkNwjv6cccr4X53dncNkIdY_niD781FQCmt6X8j8rowZZ5PdK3jrQKISA1iCX6tPWgy5phR7tPnSTtnZ4E4Z-g9gCAJCLrjlznNYbpRIs5DFYD9djtM2vsj8py50WieT79fQkoofqU0lA2A3igZIbjdev0fmzoux0ROVckcyBK6hMgj1o7Av-xCoGDiYnapHytMp5JXA0TA-5DzzTgJbTM7R3amEB50o2UW-EUQ0bYceBrTQZlWyiHJcpB1eE1MfjGkuauIO35K-y_uDMiu27iZD2lzxf3_0",
         "ukuran": "2.05 MB"
       },
       {
         "judul": "Kecamatan Kinovaro Dalam Angka 2026",
         "tanggal": "2026-09-28",
         "ringkas": "Buku Kecamatan Kinovaro Dalam Angka 2026 merupakan publikasi tahunan yang menyajikan data yang berasal dari Dinas/Instansi dan Kepala Desa serta data primer yang dikumpulkan secara langsung di lapangan. Publikasi ini merupakan lanjutan dari publikasi tahun seb",
-        "unduh": "https://webapi.bps.go.id/download.php?f=AQADsbsLzh9TZefH64E7WQIVPTUdarDasPmYFtKOmgKsKn0YkCv5cQQfag3xkoSaBw1lx9gxs-XRHn9quGqOGZ1m8VojZycKTeOw-vrizS-L9P48xpHKxW4Fz7WZ7a5zKVmoTOArK_qsbk1z61AAIrZ8YToFtOOpbVarOa3-hti-Al7QnJHP2QVuCXdUfqB9VUY_fFjS6q8fnzkG_y03u37wiB7hlSZ-s9qQ35S33Gqr4TEq6RuAXdTccCCuP85Ak-VRkFL8_PdKkAHu_eDsRmLPMGhnuTwfg1x86N1OR9TRi2N8qyoHaFu2uan3zQoK",
-        "gambar": "https://webapi.bps.go.id/cover.php?f=AQADzosWKphE9H19zNJXUoYUuMIh9HRDwCzwd8wyTqJWTeEoN0O2coW3efaeHu-N2CWfIPyfP4wk8AqnCMPUlkc0Vby7_W9l2D9HEZ1flpUj1ehpu1Wt472idggXYxKm6GFWHXzbRZ1X83Kkvq_1ZGmVJ6mVXhHCxjw2Lm6pvb0i7hmUmbZlmDhwOlwh3s4cYS7Y7Jr2iwL_-8ZWwXEsCUr1hMq4yaFNv6JAZB2V2RidX2rCLyXFT-SzNu2FowR9rN4A0dRfoydrxsGNSY22skteOKfuKH05IDTDiBjZnXqbU7uFyyXiAWwNczHN2ev6e0Zx",
+        "unduh": "https://webapi.bps.go.id/download.php?f=AQADtR_7LHVzCpCWSPDq1EtuVYj9dZVxrkrhh4OpVOQJsx-JZ-WK5BoGAu1tpCdPvh2qej1uxp7pCypY3GQlUslCaluVCYhtGH46RB-wQRKhuTc7OVh5avTq3z0ZE0rgBEnNpIbaX8-RV0pTEaGhN_1ADl_10uQBnHA_JmOJ-C5osfU6LIrwNEdJlYDvV0h09641ubedcpggTLvDqkbaf0VQuJyOsTTBAQV2fwCO2_bUEnOJU5OnwY5MmaI2oo3IDX4YjdDQt-sXmIX5Iaaw7wqQ0tCsf4V7KqC-RSWxgnM1AQoHNFtba4i-sQAULQaC",
+        "gambar": "https://webapi.bps.go.id/cover.php?f=AQADwQBOEqpKEjOL-IDSMN88tfWPj6ArgkvjfOgsQgIZhrbiUL3UVDz81LKAtPP3KdCKm6Caf9vMTrNEsFwhCrgZnZ-16HhRabl5HYBh15XX22wZUPi8IkvnAqayLqHMdFhKt4j7rxqqEMdJRjYBMYg6VNrgbUISaAq-hXqahJ_Vc4LRzpetCcgyfeU6BP8E3zzka6FgJthhImCaJ5iBIOmdHEXZu65BB60gJqIcpXIaXJM3MNv7CavQsMJJm-Eycw6dsVxI5KAO_WBy0g1FGJhY273KYsuQ0gwjJbuEVEyn2YQFqW4RwvRnfDxqHflmwVgr",
         "ukuran": "5.33 MB"
       },
       {
         "judul": "Kecamatan Marawola Barat Dalam Angka 2026",
         "tanggal": "2026-09-28",
         "ringkas": "Buku Kecamatan Marawola Barat Dalam Angka 2026 merupakan publikasi tahunan yang menyajikan data yang berasal dari Dinas/Instansi dan Kepala Desa serta data primer yang dikumpulkan secara langsung di lapangan. Publikasi ini merupakan lanjutan dari publikasi tah",
-        "unduh": "https://webapi.bps.go.id/download.php?f=AQADHJTMCLPtVaDM7NRnX940CmHI53M9oIKKzrmM3tPPtOiAa1V9r45Njr4YaFTjzfJi9dZ8blYQs4WQyn4TiwBNQiknRbXrDi-OFTfB9Fn-MZ3EvzV5MtzB5VzGIUGwjZAK6QR_503OYUCFNRi0n9NOo_D0wy8aFrSr06KJD6XIzVQaD9zxnQ6GDIc2Pd_B8Z3xdbDJ5GGsG-vTogIJuZwb_I4A0ZnjPlvqJ1FJreN4IjOotjoqhHO2kTjQ4UR_Z51_WZRfrrk1ilZpqiU6KgcSd_gT5HxKUNtfyNxP5mybrnZ18blvl_B3sWXjiHYBFzZbApb2",
-        "gambar": "https://webapi.bps.go.id/cover.php?f=AQADhfeTWk_l7RGWBBgVggKam9p-0cJhp9bjUD_zj6RmZZoyt522OkeI0Hd2Q3MTXauHyiOmZZkCmATHUvaPofT4xa56-R1zIFTQ1wwyi1Sj31Vj3kaO8QjxhjtaI7rxP-o4lpNUZsTDwR4I6cRf_PV93bJfEBoImSP851bxFqMYJolpnBuEVXsyCxItdPLVmCme_BjpgSxR_VkY1ytXqMMX9aKCX304KE5Y_ZBMnmMLkEIptsPwBvdyXFW6L5rhoS4JNMiaZCAlWaL2VSF_BtM2e-m6O2G2zrCvMQN8x3EGjPfAGAuhR4Qtf52JQhP9C8qqx_4EYrN0",
+        "unduh": "https://webapi.bps.go.id/download.php?f=AQADdA2AIvUzcc23PSmT-_eF1Wn9KAhTFD3Ord3rX_US53nSqKn5dfiZnZRYLoL_ObPSd4He4aP9QyAPwNjYtIvaDGxetHfnE3rBSvkebSp91JXEad_-pCQ3IDg64YCnU-WEGebiZ_ZdBPBMnjszx_oyLaVkM3wWm2JWj97l2DBNaPJvAQAviwIsHDp9RvBlYexuKDKBfIVeScup0cH8QuU7RCgMO1QelODgsra9PfFM0wGdhC5DXGi0uraEaIVl_tZiyWsRUYBKCIPkvl7rkW3mABDNMwy0sJfrgy_9FhTURoFPUY42R69BKkB-H6mKS3iGMoUD",
+        "gambar": "https://webapi.bps.go.id/cover.php?f=AQAD9x164UGL884QcxO2NsgJ0rQGmiPp9UMcYaeP4eIpRRHqplsGJFFR4pDIZhMq7-uNKYoZtVVsJC-rTWmxc66RKHfOyYDruD67FMo8-7k6q7RZ4kxZ1UiuqYRRb3oz7kkVrBN7HduQCv-Q0D-omEctQ2jX7c2l9r1LOjkgfxUJtdsH6Fv4b3ifb23J74mEfPPnI0MDIoIAQYAdBEzd7JrdkmCZQ0uZpA7vKYDJHyIpn0MUwTkMB5dTCPkQhOiKJhsu-2Vfr5ah3JDE8uqPp-SSzSbGra6A61OOvv45gVIrhr8KzmPBcyQRqagL6urpidil7XvPVSC0",
         "ukuran": "3.91 MB"
       },
       {
         "judul": "Kecamatan Marawola Dalam Angka 2026",
         "tanggal": "2026-09-28",
         "ringkas": "Buku Kecamatan Marawola Dalam Angka 2026 merupakan publikasi tahunan yang menyajikan data yang berasal dari Dinas/Instansi dan Kepala Desa serta data primer yang dikumpulkan secara langsung di lapangan. Publikasi ini merupakan lanjutan dari publikasi tahun seb",
-        "unduh": "https://webapi.bps.go.id/download.php?f=AQADdjMQ7R4RAP8GGtKmV5cgj8Ruwpz_GxtNjVYF9ONhIXiYV38yDmdm_rLf83Q4-Hzj74_jf-SihhUjhjJ3Fm7NYptXe-BIjk_y5ukJUcZ4itpBR8yjA3EW9MRmpPcTClSZPKRTq60vPph21kiCUdOS2bJowsQwy6qxgr8nDP0cuBBD7myB67VS3cXyKuiGJEFHo0TBHnkkb7xi6if-yhrAhRb_UT_1Xd-neaKE7eqvwD8WhQsv5BGi72hfLNgkVnKUkTQ4vgSDNUqYZUu3fc5bT586U_ygJnEfG0UmX5IV-GHbEKbbpeGz3AR7E6e1",
-        "gambar": "https://webapi.bps.go.id/cover.php?f=AQAD4SDIMQqDvTjLQMjmS_hgw-dYHiH444h-qBslGP_-9F5YKECCT00qS6HpxxzIGEmcnAeLAquL1DdQPn9M8am2sTZiuqfolIUKiaMrIkyGko41OM5TkFXdAtFVXlxcai5Qy87kMVTB2xBM8PY3oJsCMFQ43uoQ9Pm-T3Ebe8HEnmu1qPFg5AIIzav3rsX1w6i2JXxWjp2FJIfhMJhtrFEFY12HF3SLx1TULRMbKubFE7rB-aMo9KEX1JfDud1RvABPHta244zMAovnyfdI-Lt_G2OfUDb_gvOor7TOboc0fsKqZkHZ07v52ooYsg5u59rP",
+        "unduh": "https://webapi.bps.go.id/download.php?f=AQADv8caWOeRm4uLX87gwOUEzcsCiq-KzyeGafQiRANjiGZxBLJFHIbIVsu1jK5_wWvpaSFjIptRw5aUb9-6slIM-G_6qexoyFrEpnuib0d9kiHhP8AQnZoOx0mGAI1nwMNQ0ng4cIxC5pqfbYxAbgwc11v7-MyowKFy1ozcA4HT-AQ2TTSe7f417rYhF7i0_AwSMkGOBb7qz0QeTLqtBXQUpWf_JLrobL6vzZ8m7bL931pcWWVN74uG9Eac14Bl-ipDenlA9uULG7R4169nCEdxgI8n8vvnM_yP5MkTM10LtWuI1gjRFsYhxPRlUp6Z",
+        "gambar": "https://webapi.bps.go.id/cover.php?f=AQADwzJ_og2wk8rGPGy3v_Y0lWU7ZFEuMKrlJc4rYLiGXEkKUXWKTq_RUVk7s_4J9SGVN1hno5-BUrSYXapUoggJs4_vHUIQB_IofSWYqI98D76J-yPt3Jf3yeBr13Bmh1bzfCRUF1BHkvBLQEkzkSpbCkTQt9YgFoYEmiOd6OoV_1eXberjMoNL3R5C6aFbqZijRD53mkmFzlb3BuRblu0JuO8UNHGCWA7k1EoDKrNj-SAuq0ut89mNWsWutKfsReRBZemfq50T6cQUh6OV9oAevF6NEIzjraJlJPvl4_wGlHYsDNVuVPlWhHaZrPpOkwbr",
         "ukuran": "4.55 MB"
       },
       {
         "judul": "Kecamatan Sigi Kota Dalam Angka 2026",
         "tanggal": "2026-09-28",
         "ringkas": "Buku Kecamatan Sigi Kota Dalam Angka 2026 merupakan publikasi tahunan yang menyajikan data yang berasal dari Dinas/Instansi dan Kepala Desa serta data primer yang dikumpulkan secara langsung di lapangan. Publikasi ini merupakan lanjutan dari publikasi tahun se",
-        "unduh": "https://webapi.bps.go.id/download.php?f=AQADTu6pF0TWdT23kwKlwwAJiYXCUxIX50FGn4L7KCzYYYTrrSvB1bcvgOjLPmuxoLSmIXScF9zPNrVMwiEaUv7QZ08wYNLB7tylYICDd_wlXOjUVm_PjrwsTyjDgLCm6rT0L2mg6ueJw3EFDCA_WQsPsN_AKldsR91aBnQhNIj8sVsLhRTwhQkJTLBC7_IdHgXisTgEIKv1Ivh7EBwJ_ahY1_QDxBQqCqAXXO3F8KrEJODPELe-haqaAaqwWnfHTZ5zdb3sONRRgNpSEmbtkOuIUZUebnMj_mjMIL34TvHhfHz9inGCosua4LjOnJy0qg",
-        "gambar": "https://webapi.bps.go.id/cover.php?f=AQADLRJxoNU49fy8FUwKSoIUhERsMJFDkm1UaTxkwFIwvOzrUQOUE3gasGekzDwK20dVrtEjwrnROgzAPWPed9p3XaoDI57X5lYgtmZZmcgq9YBHprG5RxLad4BLHd7hy8u0_4WPR5KxEUozGzVmln_3ptHQ8etzKSIEaFtK3T9cG2zHMdB7WAAxviorCwJEZqKqYdExhowrqhkun14KRKReZj1U_-vud1PBUuGk_CPCgZKz9SDk8FzsPbC2smZv8oU06NRXi2kiEQ7CkYC_h5lTuDR-43aqBNvXTGNt--9cM1DWDKHUob5YJaapFt9mlmuphA",
+        "unduh": "https://webapi.bps.go.id/download.php?f=AQADamsrTwnJCCjgd2EBaNtelP4T6t8LuRIAEgg6oYY5pwKqG0A3tZtWLkXXXwyytsLhwuPrXjFEV0ToU2jtQ6pa42NJtxhv2VkHGkVx3EWsxcnzQdgUl3DXGItXGr_yWgoZ4fpVBRy0qiEGl6ihX8kEZl098AkdkM0PdG1HST5erUh2c0QXhi5oDD942p3Ek4kZVzMohqyEXTLvYxoxR6HLwJBusWksJlWxePP_br6zvegyGNFquwIGDgqQ9hRnowZi5zuWspOXAsM2GZsEovNO9vpmIoyu9I5laVVCtX4E7CfH47AO7J0m5p9Nx2I_yA",
+        "gambar": "https://webapi.bps.go.id/cover.php?f=AQADLZUHs2e98vsyauG7ew0TO1uRo8SjeZg50UPuP29YITRfzDaimvOoCSqChraoq0QDrUcue0ozaqEg-K6-suVX4ahcHa9BN28g9KLpUfZoYzRhfi_XDH25tgztxVNm9M-vvefb8KoblqU8AYQHVyDIhzIyOCyXJ5XraQi7fm8z7FBZNqdgdCWDnxCgBHyeHv6gTEJnKxSjlWxbwHRvtmMQ-RtqhMz5L_6MDtfVzgoJ_jdAO0bEdBNkH3a63tMATiWZW2r48ciliOk-PgzRz1EG6v6mxByH1UUtNfAHemV1hIasv2hTWjXxkjt_GCWTl5OYEA",
         "ukuran": "3.82 MB"
       },
       {
         "judul": "Kecamatan Sigi Biromaru Dalam Angka 2026",
         "tanggal": "2026-09-28",
         "ringkas": "Buku Kecamatan Sigi Biromaru Dalam Angka 2026 merupakan publikasi tahunan yang menyajikan data yang berasal dari Dinas/Instansi dan Kepala Desa serta data primer yang dikumpulkan secara langsung di lapangan. Publikasi ini merupakan lanjutan dari publikasi tahu",
-        "unduh": "https://webapi.bps.go.id/download.php?f=AQADsR3Gw8xzzoH0CX5vgXjBc9PeI0UrPh8xo4asDCZNDizK3Zke9JlXcc1VagqlK24Nn6yl3-Qboh9XUI11TOaqhlXZnR5JJrS6NeC6hU9s-xwqHUwStlB1bVIiDA48qMXLrCTxE3pzRkFlNYTJH9rlpiPyoIJMk2h1RWv13LAaVUBHAZxSPHHpKPvOD6cZrOE7Wx0PvBId5l_mv6Azr15y3yt0w8h_dVpnHpWzdXFnCddlosoEAG_YDIORf3crehqtzhgWWUz5wzeBOnX6veimp3YEWFAJr9ZYKklmyd0TW-JcRmq5FoCokvK2ZfzmRcpnHiA",
-        "gambar": "https://webapi.bps.go.id/cover.php?f=AQAD4LjTTncresDYqmHZB7ExTZkvT5n1697DPHY9ugbxO7oRUCacw8jRlT1yXmXbVVErooI3LG3Gt9KwQJbUNxQgUM-Fr7MWliPFqxUECJ1dJGcBHmFbDSDT77n2BxU_SUImF3gIx9LJzWYnzNqVufNA9-6PArpyGwYzLZpi6t980cmwZ-dTR_vbK0TDtCMmPxKxABPx32SYyvo9EFoVQT5YvjyXQsfmPfZ718ffh8RnxFvja3-KYqmKotL-uSRJrE2SQ0I0J6tqOpVjbLAfPw2e1JXS6v1eHws8YNzkQS2FevKMUKXJntUKbMz9E9kHl3pTDdvZmhs",
+        "unduh": "https://webapi.bps.go.id/download.php?f=AQADEKqgbZhWHFiVWYb7xS0wecTS0BhYW-ESFifXEv9BUEFqV8JMsNEEWt9bp-G9NkBN0w1bN6wr6zgfDck01n8aTT8c8NkHxU2blr-f8ffaHzIBQBlg6pYRS5wl0mU29xuUyKFWrjdZWSLF7r7WWhwYhK4-cWDtYxJDH3pJ2rvjPbcgWsJY8weSrrdTL-p8lHecq833bN1GBdqMcLSNPSBQv__LrzZa6Etokv-5WX-q3bPs_vWAjZa1Qs8ie7MM_H-2O3GV-qm97OrAeGCPOgaGoHXp7dzO7diwn58oshXF_gWPof4xvCnh9si_31c3VOcQrxg",
+        "gambar": "https://webapi.bps.go.id/cover.php?f=AQADzyWOvnoFJQxA3R2I8rR8o2t2Uz7-vWTH5tU-_x1LjhE-_o7sQzhEU1pNj5khNyJCNQu-4f4_4Uub24tuMwIWMo4smZB_4iDN1yvn-MJoxXJ2gAJh0ROncQJE-KNPPqE1BIeyqpoHV_aM_5GawsonC-gFB542Z1OceKcgNcaUwlHq3zXBm-bPX098EWFZ36OMgYPAolEDARmbJshSVlxP4XjjGrjSut1g7VcI62173RcZJEnZkb7SQsWvQPPCjfxWD9iLSr0mh2XTsH6Glj-EKH8o89GfShpm1ElcT7nVVj-Jva9lgryujy-6cwa50h9GxE9Z2fM",
         "ukuran": "4.60 MB"
       },
       {
         "judul": "Kecamatan Dolo Dalam Angka 2026",
         "tanggal": "2026-09-28",
         "ringkas": "Buku Kecamatan Dolo Dalam Angka 2026 merupakan publikasi tahunan yang menyajikan data yang berasal dari Dinas/Instansi dan Kepala Desa serta data primer yang dikumpulkan secara langsung di lapangan. Publikasi ini merupakan lanjutan dari publikasi tahun sebelum",
-        "unduh": "https://webapi.bps.go.id/download.php?f=AQADx0hE_DhyRhrg8HufgWCQJXKYg94F6u9xk_ODwrYAT-5Xpn-NgzDegW9_580LR6rud_QbH5NTauC4bQhnlZDlQ5R5ifTf0Nl09PGYcvnAN_t7jVw33DppIeAvu41R89ZqmWtlGqg8ofZR7hRuOFhRgn4mEjFnu2ABjrf-pBYQs3KTSjZELlVkVMfa59r8wuZe5XuUXqhUbM1wS8G12LM_8L3Pyv6sJKzSna8EqQf_00uQk1BRn-BX5OjdGyw6Mgyf8YLlpGRutokKdxzRuLNA7yBSrHpGNzal_SZwwTExiM4rmSiF57kTPZ0",
-        "gambar": "https://webapi.bps.go.id/cover.php?f=AQADPS2e7FHPCvTy_HV3OpKlb5cjDp8ihbGmxikAwGn2IhBvDGyXywbXpLO2qxunVOnhmi9k4hyAPj61FE36Q4AQZxx66NNboSMntevOu7to7aOA4eAVXX0uTNz2RwOljZY_xAMXPOaRZmOodWDJD7moaqMF9NA-vfU2LqvbfR6Xe3XO9OskIjdajM2Q1H-n6pl0YkX4aHOGn07aSQ1rFAt2JC_AGpCBjiCnVvYLE8pJ-quRKqdSuN0KT5hVPJby8Cfp4COAmo_k-4dFEAUr-k5PhZvBqw7AeBkUykCYbiKkjanxD0zAIP_5f5Iz2xU",
+        "unduh": "https://webapi.bps.go.id/download.php?f=AQADblruPxmHD0DEqW609hkO28weH9V3UcHVDvwWKAzRqcDPGy2EdHu0MNGmIz-VlkMOG9LiME2cNodnBzE7sewRasxOSw-m-IVzXd6e_2GBkV5NV5a51DpspO9cbL40EsJvpffgokkO6yOxooOJXlrCR7Pa072VzqVupQWfxEtmCfygo7Q0Tpu1jtbtHHTorlxISl2My7Tk8kYjA4fZIx0CnXrDz1KH23S8WVqVk4UKQRqyRUgCT0eaXjEclrKkuFEAIefLRnMrSJIKazo-TkF3fmkdcLdBAAUvoYdwF6XXYUBWtW7D9ndX_Xo",
+        "gambar": "https://webapi.bps.go.id/cover.php?f=AQADu29NAHB14rqxE4KEM9KE0G-gs_cjvMD8EOXmwEvytP6K1njqFp7Wxp8fCbYaAa_9Zwvo84wD4tgTc-ahElw_jegAZHoAVf0gKBlaFm0DW5pTN1MSWinXnBMhcD-8JpwKobbm0iG77r_0_9hKCqJFTNtRmLWcOWXeOq1IB5vyh8iUezhPrrr7mID-RmK7b9Q1zzeuieZi3vOcrOHP0I0bT6u2adCj-YpjJSmjLBLpV_gmNEgQBvCbJrK-xYKE_wUPEBOuLO8MLd4anFPItX5vgK52rDFI4F_CRr4jd_j12hz3y80ytnecPEiv9_Y",
         "ukuran": "3.80 MB"
       }
     ],
@@ -1588,57 +1588,57 @@ const DATA = {
         "judul": "Indeks Pembangunan Manusia (IPM) Kabupaten Sigi tahun 2025 mencapai 71,68, meningkat 0,78 (1)2026-04-06",
         "tanggal": "2026-04-06",
         "ringkas": "Pembangunan manusia di Kabupaten Sigi terus mengalami kemajuan. Status pembangunan manusia di Kabupaten Sigi sudah berada di level “tinggi”. Selama 2022–2025, IPM Kabupaten Sigi terus mengalami peningkatan setiap tahunnya, dari 69,40 pada tahun 2022 menjadi 71",
-        "unduh": "https://webapi.bps.go.id/download.php?f=AQAByypee4XK065NH7p6_brUFZV6iHeaJEYGEbts8THWeDOwsTPpG7txzSyEBNZci67uuMOB_w4wLIi3GSNsf86RP4T-eprE2uG19wwdytBPm3-0qvKEpQ71ld-AVhyGeBA3Eh6Wbp_k1v2gAs_aVXveLboh0KmTmZaInL1oM8YaLCBjs2okb9Kc54259oQcvvQXAKZ354K1QdZuhgNwLB3rszLrkBfAKCEMsKUG6XbVohMMoZ0D6oHZqvy1wH4RTFN7mYv_eTjI5JKvG_Ug2uVdhADjMGZslYkW4Y9660S0bn_HW06DqGRIlEt56CYbUMN-ARxNwOk6kroZn_xfKLyS3yIpoPC27Q",
-        "gambar": "https://webapi.bps.go.id/cover.php?f=AQAByypee4XK065NH7p6_brUFZV6iHeaJEYGEbts8THWeDOwsTPpG7txzSyEBNZci67uuMOB_w4wLIi3GSNsf86RP4T-eprE2uG19wwdytBPm3-0qvKEpQ71ld-AVhyGeBA3Eh6Wbp_k1v2gAs_aVXveLboh0KmTmZaInL1oM8YaLCBjs2okb9Kc54259oQcvvQXAKZ354K1QdZuhgNwLB3rszLrkBfAKCEMsKUG6XbVohMMoZ0D6oHZqvy1wH4RTFN7mYv_eTjI5JKvG_Ug2uVdhADjMGZslYkW4Y9660S0bn_HW06DqGRIlEt56CYbUMN-ARxNwOk6kroZn_xfKLyS3yIpoPC27Q"
+        "unduh": "https://webapi.bps.go.id/download.php?f=AQABiqXwTUeEuub9UcG_FGlsod83njc1QNoMYDQlcv4m8o9f_LkjmpjEnqAkjgz7q_3rdmMsIcMRJgu8QY_2xyFgsnASrMjctc_zAxHpjb8vMks8dR9lxhfSvgzd80WKiRSTYv1lQmsiLbOkXu1-VnIeGU2YBFD0aiqTQI5YTZiZLl09GpZPd7qh0GqGKAtr9FmhWStm4yTo8x2nwIv9fu5EUNcwYmq8IFx_9GC6XSmTVaPWkmZRMj0tlXfW8LxudX0UhbLt40z82na9lsq6bLIc6ru2nEUFTm5qDWlus_WMUoF6Gx_lQMpzLBAcSWi21PJmHRPyzQqCKd1RvzekvIL7GvKDfNcRrA",
+        "gambar": "https://webapi.bps.go.id/cover.php?f=AQABiqXwTUeEuub9UcG_FGlsod83njc1QNoMYDQlcv4m8o9f_LkjmpjEnqAkjgz7q_3rdmMsIcMRJgu8QY_2xyFgsnASrMjctc_zAxHpjb8vMks8dR9lxhfSvgzd80WKiRSTYv1lQmsiLbOkXu1-VnIeGU2YBFD0aiqTQI5YTZiZLl09GpZPd7qh0GqGKAtr9FmhWStm4yTo8x2nwIv9fu5EUNcwYmq8IFx_9GC6XSmTVaPWkmZRMj0tlXfW8LxudX0UhbLt40z82na9lsq6bLIc6ru2nEUFTm5qDWlus_WMUoF6Gx_lQMpzLBAcSWi21PJmHRPyzQqCKd1RvzekvIL7GvKDfNcRrA"
       },
       {
         "judul": "Profil Kemiskinan di Kabupaten Sigi 2025(1)2026-03-06",
         "tanggal": "2026-03-06",
         "ringkas": "Pada tahun 2025, jumlah penduduk miskin di Kabupaten Sigi berjumlah 26,03 ribu orang (10,47 persen dari total penduduk). Secara persentase, persentase penduduk miskin di kabupaten Sigi Tahun 2025 (10,47 persen) menurun dibandingkan dengan tahun 2024 (12,06 per",
-        "unduh": "https://webapi.bps.go.id/download.php?f=AQABnP_L8bqJt-blbTGe5BS08LG5tOpoPSh0sQgFAAO9R4KxTbCcHwAUJ3Dt3SkeWzXaNMCLew9of3OtVwZAdVlXmFNJ-NoOb4t8ADBXfi9K5vGCiTPUdKqwN04sZmCYK8ARC1KTwFuoE5j1suRHLAg_e2Wy-kIaN3Q_PW23qZzCF-fmJaxF9gFaHzU_rqtAFKQ73RueLfeBd7MeA7TCYVXcKMG8-Bui_NV4ei9LQbOTmmEoIC1HF4qjfuDrHqFlaUXvUO35V-PIiWWswDkM0tm-Ghqoeya-QHk",
-        "gambar": "https://webapi.bps.go.id/cover.php?f=AQABnP_L8bqJt-blbTGe5BS08LG5tOpoPSh0sQgFAAO9R4KxTbCcHwAUJ3Dt3SkeWzXaNMCLew9of3OtVwZAdVlXmFNJ-NoOb4t8ADBXfi9K5vGCiTPUdKqwN04sZmCYK8ARC1KTwFuoE5j1suRHLAg_e2Wy-kIaN3Q_PW23qZzCF-fmJaxF9gFaHzU_rqtAFKQ73RueLfeBd7MeA7TCYVXcKMG8-Bui_NV4ei9LQbOTmmEoIC1HF4qjfuDrHqFlaUXvUO35V-PIiWWswDkM0tm-Ghqoeya-QHk"
+        "unduh": "https://webapi.bps.go.id/download.php?f=AQAB-0STcFaQasVXORLKw5O2qj1WozxPlh7BX72UuvuZfu-TRZVUnA3tR9_4bJJpJv695aNKEevkwewJn0oL8Wc9wyDP75STC4YsShG2EFOP2t1RFozxgt-nWfMl9zlEMXpGHbu0sLTGzYxGTYZ_r7g-YcwRcwI1sBX7981lxifckNx6dBDDrUyIcsCpOLFuNtbjZyIqoICL3rtyoI2uMctyJNjlJkVDrVQBXrdbZ9jnYazON5Z8TUlBpMPZ8Qd8dIdUj38Vj2rGDeg74Ag3dwuT6WARX4vDVB8",
+        "gambar": "https://webapi.bps.go.id/cover.php?f=AQAB-0STcFaQasVXORLKw5O2qj1WozxPlh7BX72UuvuZfu-TRZVUnA3tR9_4bJJpJv695aNKEevkwewJn0oL8Wc9wyDP75STC4YsShG2EFOP2t1RFozxgt-nWfMl9zlEMXpGHbu0sLTGzYxGTYZ_r7g-YcwRcwI1sBX7981lxifckNx6dBDDrUyIcsCpOLFuNtbjZyIqoICL3rtyoI2uMctyJNjlJkVDrVQBXrdbZ9jnYazON5Z8TUlBpMPZ8Qd8dIdUj38Vj2rGDeg74Ag3dwuT6WARX4vDVB8"
       },
       {
         "judul": "Profil Kemiskinan di Kabupaten Sigi 2024(1)2026-03-06",
         "tanggal": "2026-03-06",
         "ringkas": "Pada tahun 2024, jumlah penduduk miskin di Kabupaten Sigi berjumlah 29,80 ribu orang (12,06 persen dari total penduduk). Secara persentase, persentase penduduk miskin di kabupaten Sigi Tahun 2024 (12,06 persen) menurun dibandingkan dengan tahun 2023 (12,83 per",
-        "unduh": "https://webapi.bps.go.id/download.php?f=AQABfJckM5-W3Dn3j5S2_QhY7ktaXL8UF-6mVDnNfBU1VexTDN8WvxOwCmusTBd2KXewNSwKHUqyVnLCMWnXaYv2pFdzkqabtkd6Dw3TAOfu4lenUINHBP16o2Wcf3TmxxcgUxTJNkSk0jDEk1bgGxE6RngX8xLwVD5FVZL2hc4YMjUDRYori3LR092ZtklhNY3XOdxwgT_y51RmO0gRGnidulf9ibh07Fmmvsi0MwfDb7ReouGDYGAVePDG7ji8RX3lDlgRFLVrqSmHQBqpUapdGHhlKQ_gmVk",
-        "gambar": "https://webapi.bps.go.id/cover.php?f=AQABfJckM5-W3Dn3j5S2_QhY7ktaXL8UF-6mVDnNfBU1VexTDN8WvxOwCmusTBd2KXewNSwKHUqyVnLCMWnXaYv2pFdzkqabtkd6Dw3TAOfu4lenUINHBP16o2Wcf3TmxxcgUxTJNkSk0jDEk1bgGxE6RngX8xLwVD5FVZL2hc4YMjUDRYori3LR092ZtklhNY3XOdxwgT_y51RmO0gRGnidulf9ibh07Fmmvsi0MwfDb7ReouGDYGAVePDG7ji8RX3lDlgRFLVrqSmHQBqpUapdGHhlKQ_gmVk"
+        "unduh": "https://webapi.bps.go.id/download.php?f=AQABO74G-fyXY7ZtdWz0FYQ3-ZScJQs47widSbEmjFw9yasfmyRZ4mzBzklebAzeKQNzVo5LcIFHJAlH0Ns_iaZOVDgKhRr4lLSk-YRcTDn6K6LMjlpzBzokq3j5b8UT_9Yli5skFwKKwSaSQgobmYD6ZfQCPbaxhyKdZqvLsmzw562upaih39pSKViarhvN98lC9mZlDUMgMj-hI7LJIRXAQ1MS2hXBO5H5qNF7BlCByoZtMA6BgaQ_6eXc0iouRn-hN_qh2olGG2UUZ2lB647dLHH5Yfaz2dk",
+        "gambar": "https://webapi.bps.go.id/cover.php?f=AQABO74G-fyXY7ZtdWz0FYQ3-ZScJQs47widSbEmjFw9yasfmyRZ4mzBzklebAzeKQNzVo5LcIFHJAlH0Ns_iaZOVDgKhRr4lLSk-YRcTDn6K6LMjlpzBzokq3j5b8UT_9Yli5skFwKKwSaSQgobmYD6ZfQCPbaxhyKdZqvLsmzw562upaih39pSKViarhvN98lC9mZlDUMgMj-hI7LJIRXAQ1MS2hXBO5H5qNF7BlCByoZtMA6BgaQ_6eXc0iouRn-hN_qh2olGG2UUZ2lB647dLHH5Yfaz2dk"
       },
       {
         "judul": "Ekonomi Kabupaten Sigi Tahun 2024 tumbuh 3,50 persen(1)2026-02-10",
         "tanggal": "2026-02-10",
         "ringkas": "Ekonomi Kabupaten Sigi tahun 2024 tumbuh sebesar 3,50 persen. Dari sisi produksi, pertumbuhan tertinggi terjadi pada Lapangan Usaha Transportasi dan Pergudangan mengalami pertumbuhan tertinggi sebesar 12,92 persen. Sementara dari sisi pengeluaran, pertumbuhan ",
-        "unduh": "https://webapi.bps.go.id/download.php?f=AQABCmMe09ZchDG6J6vXs65vPHxbdmArNFIJR2_XBm0Xbpvf2ltaz_EWwz03EUIHJKtKOAQaDqITCMTBTpRiwEwTlID_fBfrTseHN2DtCjFaIa6-ieUCsCYMkmIE3CbamqzWwBdxa_EPkw5iXo4qkytVr_08TZh5_hOBqVdFUYlWI1fno0TrFFJI85WCEt9u7pAuljbxhNyugXsz1HbyjWba0kW8ISk3H2qozMeJDLTMxYCT4BGL6Sc3LUKTlpf4nAcjYCuxXU1k4mE7t9L82q03eD0dm8MqxaEM5gnlTSTGH242Ow",
-        "gambar": "https://webapi.bps.go.id/cover.php?f=AQABCmMe09ZchDG6J6vXs65vPHxbdmArNFIJR2_XBm0Xbpvf2ltaz_EWwz03EUIHJKtKOAQaDqITCMTBTpRiwEwTlID_fBfrTseHN2DtCjFaIa6-ieUCsCYMkmIE3CbamqzWwBdxa_EPkw5iXo4qkytVr_08TZh5_hOBqVdFUYlWI1fno0TrFFJI85WCEt9u7pAuljbxhNyugXsz1HbyjWba0kW8ISk3H2qozMeJDLTMxYCT4BGL6Sc3LUKTlpf4nAcjYCuxXU1k4mE7t9L82q03eD0dm8MqxaEM5gnlTSTGH242Ow"
+        "unduh": "https://webapi.bps.go.id/download.php?f=AQABE244Fm7Ybo-vns-3qLUL0f-uJ7pQZ8cs_wOKoxSbptGdb0994kl7HrOn0OjH-MDx3UvHdkNz-gx1vcLoFuMr8xqDkOj3bd02TKOzy3-KWFquqKzDsgUAJkrnCo6A7KaKIm0GyUHsp7krdERRB-XhYUu-_nzkn4PCW26MDR41YpdfWzDINNgylJ9lPXdGwFCyvaIJ5-SjP2Dt8HAlzHURoKI8_2njZ6eR6I8MeBbUnKw-iv_Aq52BttOiEm-OtNdjCUUiBehuR5FI4zX7-eU95pmm9o4m8sxfg3noKbjOucedKQ",
+        "gambar": "https://webapi.bps.go.id/cover.php?f=AQABE244Fm7Ybo-vns-3qLUL0f-uJ7pQZ8cs_wOKoxSbptGdb0994kl7HrOn0OjH-MDx3UvHdkNz-gx1vcLoFuMr8xqDkOj3bd02TKOzy3-KWFquqKzDsgUAJkrnCo6A7KaKIm0GyUHsp7krdERRB-XhYUu-_nzkn4PCW26MDR41YpdfWzDINNgylJ9lPXdGwFCyvaIJ5-SjP2Dt8HAlzHURoKI8_2njZ6eR6I8MeBbUnKw-iv_Aq52BttOiEm-OtNdjCUUiBehuR5FI4zX7-eU95pmm9o4m8sxfg3noKbjOucedKQ"
       },
       {
         "judul": "Indeks Pembangunan Manusia (IPM) Kabupaten Sigi tahun 2023 mencapai 70,28, meningkat 0,88 (1)2026-02-10",
         "tanggal": "2026-02-10",
         "ringkas": "Pembangunan manusia di Kabupaten Sigi terus mengalami kemajuan. Status pembangunan manusia di Kabupaten Sigi sudah berada di level “tinggi”. Selama 2020–2023, IPM Kabupaten Sigi terus mengalami peningkatan setiap tahunnya, dari 68,48 pada tahun 2020 menjadi 70",
-        "unduh": "https://webapi.bps.go.id/download.php?f=AQABcVhHkDt34ju7ve_mnU-jNYJTYqvnWDGWtQVq6In0lBeBwCmiFxEpZcbY6joNGg3TRUBV-jbdA6YImMqylyNtlZAKmRBmOf4vWydg5LTqQZMYwAXCX4rTfSoA3MOv6p_Gs7S9iGQ1XUk__2VoSGAtWhkd2IyiEM0YbGsX9OPIHhS-_u_Hz-lVpl_SGm5BMoe0myN10UEWDyxwqRnamif63Rj6wlnXuDzVoQsjvoJfhwIPVN7MYpQlsHYGfdNAIkofCFiuikn40ep2fWvnPAgjdQ71rTJ-CxS40QwvViqERf8AuKuKsjKPkXuItrWm5qhI89L6AqwkbaGhmsOyho3mXdgg9gVKbw",
-        "gambar": "https://webapi.bps.go.id/cover.php?f=AQABcVhHkDt34ju7ve_mnU-jNYJTYqvnWDGWtQVq6In0lBeBwCmiFxEpZcbY6joNGg3TRUBV-jbdA6YImMqylyNtlZAKmRBmOf4vWydg5LTqQZMYwAXCX4rTfSoA3MOv6p_Gs7S9iGQ1XUk__2VoSGAtWhkd2IyiEM0YbGsX9OPIHhS-_u_Hz-lVpl_SGm5BMoe0myN10UEWDyxwqRnamif63Rj6wlnXuDzVoQsjvoJfhwIPVN7MYpQlsHYGfdNAIkofCFiuikn40ep2fWvnPAgjdQ71rTJ-CxS40QwvViqERf8AuKuKsjKPkXuItrWm5qhI89L6AqwkbaGhmsOyho3mXdgg9gVKbw"
+        "unduh": "https://webapi.bps.go.id/download.php?f=AQABEFas4K_RP18KG4j2rEIqknHhg2q39wOW6TxqH9T9CDrheepiCs6XeELCta7lGc3gNbo9IBkWJ1RsmQCKl8Ss5WuW12eVccAJ7rqql12xG7IFNAODeVIeHrZkZSmepZJZQ_4a27RWneWrIx-fG_t7ozAkVCpCxtQx5GCWCPWhf0ais7rOU59sHDC_VbxHljO2wxaVM_RDoDx9a32-LKSg7AcKUM7IrKUdtqDdLmTK7JSwIlAFgGtnvemi9mcf9sAsItveKRYrWUxTcWlQCid6NtLHnRY9vg1wRLN2lbLUWzXB31nw8_UUw1-8iLeXDJMWtKG4eB1uBoukKSHIUk3GpXEA2k28wQ",
+        "gambar": "https://webapi.bps.go.id/cover.php?f=AQABEFas4K_RP18KG4j2rEIqknHhg2q39wOW6TxqH9T9CDrheepiCs6XeELCta7lGc3gNbo9IBkWJ1RsmQCKl8Ss5WuW12eVccAJ7rqql12xG7IFNAODeVIeHrZkZSmepZJZQ_4a27RWneWrIx-fG_t7ozAkVCpCxtQx5GCWCPWhf0ais7rOU59sHDC_VbxHljO2wxaVM_RDoDx9a32-LKSg7AcKUM7IrKUdtqDdLmTK7JSwIlAFgGtnvemi9mcf9sAsItveKRYrWUxTcWlQCid6NtLHnRY9vg1wRLN2lbLUWzXB31nw8_UUw1-8iLeXDJMWtKG4eB1uBoukKSHIUk3GpXEA2k28wQ"
       },
       {
         "judul": "Poster Luas Panen",
         "tanggal": null,
         "ringkas": "",
-        "unduh": "https://webapi.bps.go.id/download.php?f=AQABUFt0b0y2E5RmlguWNsNrXkkKjZQhO3PHTlt9jeqZ1htPP8SPjrWC77PyZwJHLYFtSVW43_hdbtMf4OP9szSFM3t48n7GAf--n0bBObaPW4gtMFT3LE_ytgaap8InyrVEI0IKCW8wQtjBdzrTJjIS1BI8AYnun8BDlbrXva86tnUFEVbiyhxBueWWb2TtsbUYfoa2e6QrkHMGRA",
-        "gambar": "https://webapi.bps.go.id/cover.php?f=AQABUFt0b0y2E5RmlguWNsNrXkkKjZQhO3PHTlt9jeqZ1htPP8SPjrWC77PyZwJHLYFtSVW43_hdbtMf4OP9szSFM3t48n7GAf--n0bBObaPW4gtMFT3LE_ytgaap8InyrVEI0IKCW8wQtjBdzrTJjIS1BI8AYnun8BDlbrXva86tnUFEVbiyhxBueWWb2TtsbUYfoa2e6QrkHMGRA"
+        "unduh": "https://webapi.bps.go.id/download.php?f=AQABpFIt8mTvMGFGl0JWfRiLfld6M4yfnKP6tPSkCJi4eYG3RIV7z2B0vHT6PamVsJo47bmU12FmXYLhge5xUBPPY_of-mKoRxuoQPPPmb1Ag371gFlCwCRP26bf-9tHizopxcFdN-0MLz0jK0P8R0OMmqSasQ0S6k4GZC7DykCCTcYP-WXNUuYwVh22Vm35_s7mroYULHGnOqrUhA",
+        "gambar": "https://webapi.bps.go.id/cover.php?f=AQABpFIt8mTvMGFGl0JWfRiLfld6M4yfnKP6tPSkCJi4eYG3RIV7z2B0vHT6PamVsJo47bmU12FmXYLhge5xUBPPY_of-mKoRxuoQPPPmb1Ag371gFlCwCRP26bf-9tHizopxcFdN-0MLz0jK0P8R0OMmqSasQ0S6k4GZC7DykCCTcYP-WXNUuYwVh22Vm35_s7mroYULHGnOqrUhA"
       },
       {
         "judul": "Potret Pendidikan",
         "tanggal": null,
         "ringkas": "",
-        "unduh": "https://webapi.bps.go.id/download.php?f=AQABd62h4wnsnq6cNi-D-X_6u6lfzU7gGB1-3P4FenMIxNvO2SYWzDXLgRzRrHyBbknDzroJV1EJlKTVSnLjPZHOA4fNSfwh4BBED0JZHvQ48wZgmF48LsUnzv0xatByBvpELGOHLXcb79A9xC1Fo6wVscTm6uGD7pwVUQiC0WCxmWyEkN8ybvwSad6kltWN9_pxsCMKlmnNjkKEQw",
-        "gambar": "https://webapi.bps.go.id/cover.php?f=AQABd62h4wnsnq6cNi-D-X_6u6lfzU7gGB1-3P4FenMIxNvO2SYWzDXLgRzRrHyBbknDzroJV1EJlKTVSnLjPZHOA4fNSfwh4BBED0JZHvQ48wZgmF48LsUnzv0xatByBvpELGOHLXcb79A9xC1Fo6wVscTm6uGD7pwVUQiC0WCxmWyEkN8ybvwSad6kltWN9_pxsCMKlmnNjkKEQw"
+        "unduh": "https://webapi.bps.go.id/download.php?f=AQABlPEzOww6Ayo8eornQGb3P6gt-_FJwp9ERx4n_Zik0uYalsT-9_-bp9glhZs3PoO-F6ql1zraK4m0gf7_w-WAyF0UmsVegK7iccygd5PUfoXUcrsnc9yGC5vROZzu6JTxKs79QuoCnMy91rFHZAmYEnQLVaXECwHGI-FCEUlSzyAiXAjBPWcmsqn7w7FOhFzs85sGKwuJIT0PrA",
+        "gambar": "https://webapi.bps.go.id/cover.php?f=AQABlPEzOww6Ayo8eornQGb3P6gt-_FJwp9ERx4n_Zik0uYalsT-9_-bp9glhZs3PoO-F6ql1zraK4m0gf7_w-WAyF0UmsVegK7iccygd5PUfoXUcrsnc9yGC5vROZzu6JTxKs79QuoCnMy91rFHZAmYEnQLVaXECwHGI-FCEUlSzyAiXAjBPWcmsqn7w7FOhFzs85sGKwuJIT0PrA"
       },
       {
         "judul": "Poster Garis Kemiskinan",
         "tanggal": null,
         "ringkas": "",
-        "unduh": "https://webapi.bps.go.id/download.php?f=AQAB28YAO4SmBNCTc1D5Wo3BwWaZcf7RXPZ1dVn2TymquvjCV-fJPIL4S5JMK3-dMHp1Rib3AuUVB5lZbmBvERAhX_NZdXt28UHdAlHm3Lcg4u3hriRBGuz9YlZmOp1Fa3pbVwIM1DXloPeNdXtn_Oe0EaNCTNLQf3BtwcluVYEHPCeZqzXDCMEI8YvGsT_6xh8-2zd3BIR4yuggZpObPGlzKSTbHYiigA",
-        "gambar": "https://webapi.bps.go.id/cover.php?f=AQAB28YAO4SmBNCTc1D5Wo3BwWaZcf7RXPZ1dVn2TymquvjCV-fJPIL4S5JMK3-dMHp1Rib3AuUVB5lZbmBvERAhX_NZdXt28UHdAlHm3Lcg4u3hriRBGuz9YlZmOp1Fa3pbVwIM1DXloPeNdXtn_Oe0EaNCTNLQf3BtwcluVYEHPCeZqzXDCMEI8YvGsT_6xh8-2zd3BIR4yuggZpObPGlzKSTbHYiigA"
+        "unduh": "https://webapi.bps.go.id/download.php?f=AQAB_GP1pZ1jHNS3xiit4QjUiopB_DaD9T49VwNzbJ9__5uvA1Mk0zXVrxjvbvEYRZTe3a7slVhmfNBMVutR_wt6w0Op4NDaXpV88goNLeXqXHJVh9zSJDp59u-zgd8YjCQ-lWTfMbAJqAs4Fti8wRZLiltERDDDC3rwo9ErtpJPj9n-5QLuO3zJycEZyiNU0RqUa-2pY9wlAgGMfSe6qdJMK-ruSF4rPg",
+        "gambar": "https://webapi.bps.go.id/cover.php?f=AQAB_GP1pZ1jHNS3xiit4QjUiopB_DaD9T49VwNzbJ9__5uvA1Mk0zXVrxjvbvEYRZTe3a7slVhmfNBMVutR_wt6w0Op4NDaXpV88goNLeXqXHJVh9zSJDp59u-zgd8YjCQ-lWTfMbAJqAs4Fti8wRZLiltERDDDC3rwo9ErtpJPj9n-5QLuO3zJycEZyiNU0RqUa-2pY9wlAgGMfSe6qdJMK-ruSF4rPg"
       }
     ]
   }
